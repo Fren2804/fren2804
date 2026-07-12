@@ -138,6 +138,25 @@ My main focus was the backend, working on the API, database structure, real-time
 
 ## GitHub Stats
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=My%20GitHub%20Stats&include_all_commits=true&theme=dark)](https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=My%20GitHub%20Stats&include_all_commits=true&theme=dark)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&theme=dark)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=My%20GitHub%20Stats&include_all_commits=true&theme=dark">
+        <img
+          src="https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=My%20GitHub%20Stats&include_all_commits=true&theme=dark"
+          alt="My GitHub Stats"
+          width="100%"
+        />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&theme=dark">
+        <img
+          src="https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&theme=dark"
+          alt="Most Used Languages"
+          width="100%"
+        />
+      </a>
+    </td>
+  </tr>
+</table>

@@ -138,6 +138,25 @@ Mi enfoque principal fue el backend, trabajando en la API, la estructura de la b
 
 ## Estadísticas de GitHub
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Fren2804\&custom_title=My%20GitHub%20Stats\&include_all_commits=true\&theme=dark)](https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=My%20GitHub%20Stats&include_all_commits=true&theme=dark)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804\&layout=compact\&hide_progress=true\&langs_count=8\&hide_values=true\&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&theme=dark)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=Mis%20estad%C3%ADsticas%20de%20GitHub&include_all_commits=true&theme=dark">
+        <img
+          src="https://github-stats-extended.vercel.app/api?username=Fren2804&custom_title=Mis%20estad%C3%ADsticas%20de%20GitHub&include_all_commits=true&theme=dark"
+          alt="Mis estadísticas de GitHub"
+          width="100%"
+        />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&custom_title=Lenguajes%20m%C3%A1s%20usados&theme=dark">
+        <img
+          src="https://github-stats-extended.vercel.app/api/top-langs?username=Fren2804&layout=compact&hide_progress=true&langs_count=8&hide_values=true&custom_title=Lenguajes%20m%C3%A1s%20usados&theme=dark"
+          alt="Lenguajes más usados"
+          width="100%"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
